@@ -569,7 +569,6 @@
       <div class="wordmark">OSINT <span>Writeups</span></div>
       <nav>
         <a href="#list" class="nav-hide">Writeups</a>
-        <a href="#" onclick="openModal(); return false;" class="nav-add">+ Add</a>
       </nav>
     </div>
   </div>
@@ -672,9 +671,7 @@
 
   </div>
 
-  <div class="add-row">
-    <button class="add-writeup-btn" onclick="openModal()">+ New writeup</button>
-  </div>
+  
 </div>
 
 <!-- FOOTER -->
@@ -686,70 +683,6 @@
     </div>
   </div>
 </footer>
-
-<!-- MODAL -->
-<div class="modal-bg" id="modal-m" onclick="closeOverlay(event)">
-  <div class="modal">
-    <div class="modal-head">
-      <h3>New Writeup</h3>
-      <button class="modal-close" onclick="closeModal()">✕</button>
-    </div>
-    <div class="modal-body">
-      <div class="fg">
-        <label class="fl">Title</label>
-        <input type="text" class="fi" id="m-title" placeholder="Challenge name">
-      </div>
-      <div class="frow">
-        <div class="fg">
-          <label class="fl">CTF Event</label>
-          <input type="text" class="fi" id="m-event" placeholder="NahamCon 2025">
-        </div>
-        <div class="fg">
-          <label class="fl">Challenge #</label>
-          <input type="text" class="fi" id="m-num" placeholder="#07">
-        </div>
-      </div>
-      <div class="frow">
-        <div class="fg">
-          <label class="fl">Category</label>
-          <select class="fse" id="m-cat">
-            <option value="geo">Geolocation</option>
-            <option value="social">Social Media</option>
-            <option value="image">Image OSINT</option>
-            <option value="network">Network</option>
-            <option value="other">Other</option>
-          </select>
-        </div>
-        <div class="fg">
-          <label class="fl">Difficulty</label>
-          <select class="fse" id="m-diff">
-            <option value="easy">Easy</option>
-            <option value="medium">Medium</option>
-            <option value="hard">Hard</option>
-          </select>
-        </div>
-      </div>
-      <div class="fg">
-        <label class="fl">Brief</label>
-        <textarea class="fta" id="m-brief" placeholder="What was the challenge?"></textarea>
-      </div>
-      <div class="fg">
-        <label class="fl">Method</label>
-        <textarea class="fta" id="m-method" placeholder="How did you solve it?"></textarea>
-      </div>
-      <div class="fg">
-        <label class="fl">Tools</label>
-        <input type="text" class="fi" id="m-tools" placeholder="Google Lens · Yandex · Maltego">
-      </div>
-      <div class="fg">
-        <label class="fl">Flag</label>
-        <input type="text" class="fi" id="m-flag" placeholder="CTF{…}">
-      </div>
-      <button class="modal-submit" onclick="addWriteup()">Add Writeup</button>
-    </div>
-  </div>
-</div>
-
 <script>
   document.getElementById('footer-date-m').textContent = new Date().toISOString().split('T')[0];
 
